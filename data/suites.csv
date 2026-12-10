@@ -1,68 +1,68 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"  Adding, updating quantity and removing products from the cart (PLAN.md section 3).","25758","Add multiple products and validate each subtotal","","Thu Dec 10 20:43:34 UTC 2026","passed","Thu Dec 10 20:44:00 UTC 2026","","Shopping cart","Add multiple products and validate each subtotal",""
+"  Contract of the public Search resource (PLAN.md section 4). The site always responds with
+  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","190","Search for an existing product term","","Thu Dec 10 20:43:34 UTC 2026","passed","Thu Dec 10 20:43:34 UTC 2026","","Search Product API","Search for an existing product term",""
+"  Adding, updating quantity and removing products from the cart (PLAN.md section 3).","4270","Remove a product from the cart","","Thu Dec 10 20:44:00 UTC 2026","passed","Thu Dec 10 20:44:04 UTC 2026","","Shopping cart","Remove a product from the cart",""
+"  New user sign-up via UI (PLAN.md section 3). Each scenario is independent and self-cleaning
+  (PLAN.md section 7): they don't depend on each other and don't leave orphaned test accounts,
+  so they can run safely in parallel.","8467","Register a new user with valid data and then delete the account","","Thu Dec 10 20:45:17 UTC 2026","passed","Thu Dec 10 20:45:26 UTC 2026","","User registration","Register a new user with valid data and then delete the account",""
 "  Full account lifecycle chained together with generated data (PLAN.md section 4):
-  create -> verify -> update -> getDetail -> delete.","4472","Create, verify, update, fetch and delete an account","","Wed Dec 09 18:46:27 UTC 2026","passed","Wed Dec 09 18:46:31 UTC 2026","","Account Lifecycle API","Create, verify, update, fetch and delete an account",""
-"  Product listing, search and detail view (PLAN.md section 3).","3943","Search a product by name and get coherent results","","Wed Dec 09 18:47:57 UTC 2026","passed","Wed Dec 09 18:48:01 UTC 2026","","Product search and details","Search a product by name and get coherent results",""
-"  Quick check used as a pre-flight for the UI suite: confirms that the base Page Objects
-  (BasePage, HeaderComponent, FooterComponent, HomePage) work correctly against the real site.","870","The homepage loads with a working header","","Wed Dec 09 18:47:19 UTC 2026","failed","Wed Dec 09 18:47:20 UTC 2026","","Home page smoke checks","The homepage loads with a working header",""
+  create -> verify -> update -> getDetail -> delete.","4573","Create, verify, update, fetch and delete an account","","Thu Dec 10 20:43:29 UTC 2026","passed","Thu Dec 10 20:43:34 UTC 2026","","Account Lifecycle API","Create, verify, update, fetch and delete an account",""
 "  Full checkout with a logged-in user: address, dummy card payment and total recalculation by
   quantity (PLAN.md section 3). The site has no real coupon field (PLAN.md section 11); that
-  scope is covered here via the total recalculation instead.","15752","Place an order with a dummy card and see the order confirmation","","Wed Dec 09 18:47:02 UTC 2026","passed","Wed Dec 09 18:47:18 UTC 2026","","Checkout","Place an order with a dummy card and see the order confirmation",""
+  scope is covered here via the total recalculation instead.","11145","Recalculate totals when the quantity changes","","Thu Dec 10 20:44:19 UTC 2026","passed","Thu Dec 10 20:44:30 UTC 2026","","Checkout","Recalculate totals when the quantity changes",""
+"  Full checkout with a logged-in user: address, dummy card payment and total recalculation by
+  quantity (PLAN.md section 3). The site has no real coupon field (PLAN.md section 11); that
+  scope is covered here via the total recalculation instead.","14945","Proceed to checkout as a logged-in user and see the correct address","","Thu Dec 10 20:44:04 UTC 2026","passed","Thu Dec 10 20:44:19 UTC 2026","","Checkout","Proceed to checkout as a logged-in user and see the correct address",""
 "  Contract of the public verifyLogin resource (PLAN.md section 4). The site always responds
   with HTTP 200; the real contract code travels in the ""responseCode""/""message"" fields of the
   body. The scenario that needs valid credentials creates its own ""seed"" user via the API
-  (there is no real persistent account to use as a fixture) and removes it when done.","390","Verify login without the email parameter","","Wed Dec 09 18:46:30 UTC 2026","passed","Wed Dec 09 18:46:31 UTC 2026","","Verify Login API","Verify login without the email parameter",""
-"  Contract of the public Search resource (PLAN.md section 4). The site always responds with
-  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","505","Search for an existing product term","","Wed Dec 09 18:46:32 UTC 2026","passed","Wed Dec 09 18:46:32 UTC 2026","","Search Product API","Search for an existing product term",""
+  (there is no real persistent account to use as a fixture) and removes it when done.","3648","Verify login with valid credentials","","Thu Dec 10 20:43:29 UTC 2026","passed","Thu Dec 10 20:43:33 UTC 2026","","Verify Login API","Verify login with valid credentials",""
 "  Full checkout with a logged-in user: address, dummy card payment and total recalculation by
   quantity (PLAN.md section 3). The site has no real coupon field (PLAN.md section 11); that
-  scope is covered here via the total recalculation instead.","11101","Proceed to checkout as a logged-in user and see the correct address","","Wed Dec 09 18:46:58 UTC 2026","passed","Wed Dec 09 18:47:09 UTC 2026","","Checkout","Proceed to checkout as a logged-in user and see the correct address",""
-"  Quick check used as a pre-flight for the UI suite: confirms that the base Page Objects
-  (BasePage, HeaderComponent, FooterComponent, HomePage) work correctly against the real site.","3343","Newsletter subscription from the footer succeeds","","Wed Dec 09 18:47:20 UTC 2026","passed","Wed Dec 09 18:47:23 UTC 2026","","Home page smoke checks","Newsletter subscription from the footer succeeds",""
-"  Adding, updating quantity and removing products from the cart (PLAN.md section 3).","4610","Remove a product from the cart","","Wed Dec 09 18:46:54 UTC 2026","passed","Wed Dec 09 18:46:58 UTC 2026","","Shopping cart","Remove a product from the cart",""
+  scope is covered here via the total recalculation instead.","17985","Place an order with a dummy card and see the order confirmation","","Thu Dec 10 20:44:33 UTC 2026","passed","Thu Dec 10 20:44:51 UTC 2026","","Checkout","Place an order with a dummy card and see the order confirmation",""
 "  Contract of the public verifyLogin resource (PLAN.md section 4). The site always responds
   with HTTP 200; the real contract code travels in the ""responseCode""/""message"" fields of the
   body. The scenario that needs valid credentials creates its own ""seed"" user via the API
-  (there is no real persistent account to use as a fixture) and removes it when done.","259","Verify login with invalid credentials","","Wed Dec 09 18:46:30 UTC 2026","passed","Wed Dec 09 18:46:30 UTC 2026","","Verify Login API","Verify login with invalid credentials",""
+  (there is no real persistent account to use as a fixture) and removes it when done.","205","Verify login without the email parameter","","Thu Dec 10 20:43:33 UTC 2026","passed","Thu Dec 10 20:43:33 UTC 2026","","Verify Login API","Verify login without the email parameter",""
 "  Contract of the public Products resource (PLAN.md section 4). The site always responds with
-  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","707","Get the full products list","","Wed Dec 09 18:46:31 UTC 2026","passed","Wed Dec 09 18:46:32 UTC 2026","","Products API","Get the full products list",""
+  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","182","POST is not supported on the products list endpoint","","Thu Dec 10 20:43:34 UTC 2026","passed","Thu Dec 10 20:43:34 UTC 2026","","Products API","POST is not supported on the products list endpoint",""
+"  Quick check used as a pre-flight for the UI suite: confirms that the base Page Objects
+  (BasePage, HeaderComponent, FooterComponent, HomePage) work correctly against the real site.","1445","The homepage loads with a working header","","Thu Dec 10 20:44:30 UTC 2026","passed","Thu Dec 10 20:44:32 UTC 2026","","Home page smoke checks","The homepage loads with a working header",""
+"  Contract of the public verifyLogin resource (PLAN.md section 4). The site always responds
+  with HTTP 200; the real contract code travels in the ""responseCode""/""message"" fields of the
+  body. The scenario that needs valid credentials creates its own ""seed"" user via the API
+  (there is no real persistent account to use as a fixture) and removes it when done.","175","Verify login with invalid credentials","","Thu Dec 10 20:43:33 UTC 2026","passed","Thu Dec 10 20:43:33 UTC 2026","","Verify Login API","Verify login with invalid credentials",""
+"  Quick check used as a pre-flight for the UI suite: confirms that the base Page Objects
+  (BasePage, HeaderComponent, FooterComponent, HomePage) work correctly against the real site.","2318","Newsletter subscription from the footer succeeds","","Thu Dec 10 20:44:32 UTC 2026","passed","Thu Dec 10 20:44:34 UTC 2026","","Home page smoke checks","Newsletter subscription from the footer succeeds",""
+"  Adding, updating quantity and removing products from the cart (PLAN.md section 3).","5807","Update quantity from the product detail page","","Thu Dec 10 20:44:00 UTC 2026","passed","Thu Dec 10 20:44:05 UTC 2026","","Shopping cart","Update quantity from the product detail page",""
 "  Login/logout with an already registered account (PLAN.md section 3). The ""seed"" user is
   created via UI at the start of each scenario that needs it and removed in a best-effort
-  cleanup hook (PLAN.md section 7).","27203","Login with valid credentials shows the logged-in user","","Wed Dec 09 18:47:23 UTC 2026","passed","Wed Dec 09 18:47:50 UTC 2026","","Login and logout","Login with valid credentials shows the logged-in user",""
+  cleanup hook (PLAN.md section 7).","3018","Login with invalid credentials shows an error","","Thu Dec 10 20:44:51 UTC 2026","passed","Thu Dec 10 20:44:54 UTC 2026","","Login and logout","Login with invalid credentials shows an error",""
+"  Quick check used as a pre-flight for the UI suite: confirms that the base Page Objects
+  (BasePage, HeaderComponent, FooterComponent, HomePage) work correctly against the real site.","3290","Category navigation from the homepage works","","Thu Dec 10 20:44:34 UTC 2026","passed","Thu Dec 10 20:44:37 UTC 2026","","Home page smoke checks","Category navigation from the homepage works",""
+"  Login/logout with an already registered account (PLAN.md section 3). The ""seed"" user is
+  created via UI at the start of each scenario that needs it and removed in a best-effort
+  cleanup hook (PLAN.md section 7).","31331","Logout from a logged-in session","","Thu Dec 10 20:44:54 UTC 2026","passed","Thu Dec 10 20:45:26 UTC 2026","","Login and logout","Logout from a logged-in session",""
 "  New user sign-up via UI (PLAN.md section 3). Each scenario is independent and self-cleaning
   (PLAN.md section 7): they don't depend on each other and don't leave orphaned test accounts,
-  so they can run safely in parallel.","13914","Attempt to register with an already existing email shows an error","","Wed Dec 09 18:48:06 UTC 2026","passed","Wed Dec 09 18:48:20 UTC 2026","","User registration","Attempt to register with an already existing email shows an error",""
-"  Product listing, search and detail view (PLAN.md section 3).","3546","View the list of all products","","Wed Dec 09 18:47:54 UTC 2026","passed","Wed Dec 09 18:47:57 UTC 2026","","Product search and details","View the list of all products",""
+  so they can run safely in parallel.","14544","Attempt to register with an already existing email shows an error","","Thu Dec 10 20:45:26 UTC 2026","passed","Thu Dec 10 20:45:40 UTC 2026","","User registration","Attempt to register with an already existing email shows an error",""
+"  Contract of the public Brands resource (PLAN.md section 4). The site always responds with
+  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","214","Get the full brands list","","Thu Dec 10 20:43:34 UTC 2026","passed","Thu Dec 10 20:43:34 UTC 2026","","Brands API","Get the full brands list",""
+"  Product listing, search and detail view (PLAN.md section 3).","3564","Search a product by name and get coherent results","","Thu Dec 10 20:45:11 UTC 2026","passed","Thu Dec 10 20:45:14 UTC 2026","","Product search and details","Search a product by name and get coherent results",""
+"  Product listing, search and detail view (PLAN.md section 3).","3232","View the list of all products","","Thu Dec 10 20:45:07 UTC 2026","passed","Thu Dec 10 20:45:11 UTC 2026","","Product search and details","View the list of all products",""
 "  Login/logout with an already registered account (PLAN.md section 3). The ""seed"" user is
   created via UI at the start of each scenario that needs it and removed in a best-effort
-  cleanup hook (PLAN.md section 7).","34180","Logout from a logged-in session","","Wed Dec 09 18:47:30 UTC 2026","passed","Wed Dec 09 18:48:04 UTC 2026","","Login and logout","Logout from a logged-in session",""
-"  Quick check used as a pre-flight for the UI suite: confirms that the base Page Objects
-  (BasePage, HeaderComponent, FooterComponent, HomePage) work correctly against the real site.","4422","Category navigation from the homepage works","","Wed Dec 09 18:47:22 UTC 2026","passed","Wed Dec 09 18:47:26 UTC 2026","","Home page smoke checks","Category navigation from the homepage works",""
+  cleanup hook (PLAN.md section 7).","30128","Login with valid credentials shows the logged-in user","","Thu Dec 10 20:44:37 UTC 2026","passed","Thu Dec 10 20:45:07 UTC 2026","","Login and logout","Login with valid credentials shows the logged-in user",""
+"  Adding, updating quantity and removing products from the cart (PLAN.md section 3).","25469","Add a product to the cart and verify quantity and price","","Thu Dec 10 20:43:34 UTC 2026","passed","Thu Dec 10 20:44:00 UTC 2026","","Shopping cart","Add a product to the cart and verify quantity and price",""
+"  Contract of the public Brands resource (PLAN.md section 4). The site always responds with
+  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","169","PUT is not supported on the brands list endpoint","","Thu Dec 10 20:43:34 UTC 2026","passed","Thu Dec 10 20:43:34 UTC 2026","","Brands API","PUT is not supported on the brands list endpoint",""
 "  Contract of the public Products resource (PLAN.md section 4). The site always responds with
-  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","246","POST is not supported on the products list endpoint","","Wed Dec 09 18:46:31 UTC 2026","passed","Wed Dec 09 18:46:32 UTC 2026","","Products API","POST is not supported on the products list endpoint",""
-"  Contract of the public Brands resource (PLAN.md section 4). The site always responds with
-  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","291","Get the full brands list","","Wed Dec 09 18:46:31 UTC 2026","passed","Wed Dec 09 18:46:31 UTC 2026","","Brands API","Get the full brands list",""
+  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","243","Get the full products list","","Thu Dec 10 20:43:34 UTC 2026","passed","Thu Dec 10 20:43:34 UTC 2026","","Products API","Get the full products list",""
 "  Contract of the public verifyLogin resource (PLAN.md section 4). The site always responds
   with HTTP 200; the real contract code travels in the ""responseCode""/""message"" fields of the
   body. The scenario that needs valid credentials creates its own ""seed"" user via the API
-  (there is no real persistent account to use as a fixture) and removes it when done.","3235","Verify login with valid credentials","","Wed Dec 09 18:46:27 UTC 2026","passed","Wed Dec 09 18:46:30 UTC 2026","","Verify Login API","Verify login with valid credentials",""
-"  Product listing, search and detail view (PLAN.md section 3).","4327","View a product's detail","","Wed Dec 09 18:48:01 UTC 2026","passed","Wed Dec 09 18:48:06 UTC 2026","","Product search and details","View a product's detail",""
+  (there is no real persistent account to use as a fixture) and removes it when done.","175","DELETE is not supported on the verify login endpoint","","Thu Dec 10 20:43:33 UTC 2026","passed","Thu Dec 10 20:43:34 UTC 2026","","Verify Login API","DELETE is not supported on the verify login endpoint",""
+"  Product listing, search and detail view (PLAN.md section 3).","3009","View a product's detail","","Thu Dec 10 20:45:14 UTC 2026","passed","Thu Dec 10 20:45:17 UTC 2026","","Product search and details","View a product's detail",""
 "  Contract of the public Search resource (PLAN.md section 4). The site always responds with
-  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","321","Searching without the required parameter fails","","Wed Dec 09 18:46:32 UTC 2026","passed","Wed Dec 09 18:46:32 UTC 2026","","Search Product API","Searching without the required parameter fails",""
-"  Contract of the public verifyLogin resource (PLAN.md section 4). The site always responds
-  with HTTP 200; the real contract code travels in the ""responseCode""/""message"" fields of the
-  body. The scenario that needs valid credentials creates its own ""seed"" user via the API
-  (there is no real persistent account to use as a fixture) and removes it when done.","389","DELETE is not supported on the verify login endpoint","","Wed Dec 09 18:46:31 UTC 2026","passed","Wed Dec 09 18:46:31 UTC 2026","","Verify Login API","DELETE is not supported on the verify login endpoint",""
-"  Adding, updating quantity and removing products from the cart (PLAN.md section 3).","18461","Add multiple products and validate each subtotal","","Wed Dec 09 18:46:35 UTC 2026","passed","Wed Dec 09 18:46:54 UTC 2026","","Shopping cart","Add multiple products and validate each subtotal",""
-"  Contract of the public Brands resource (PLAN.md section 4). The site always responds with
-  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","190","PUT is not supported on the brands list endpoint","","Wed Dec 09 18:46:31 UTC 2026","passed","Wed Dec 09 18:46:31 UTC 2026","","Brands API","PUT is not supported on the brands list endpoint",""
-"  Adding, updating quantity and removing products from the cart (PLAN.md section 3).","17877","Add a product to the cart and verify quantity and price","","Wed Dec 09 18:46:35 UTC 2026","passed","Wed Dec 09 18:46:53 UTC 2026","","Shopping cart","Add a product to the cart and verify quantity and price",""
-"  Full checkout with a logged-in user: address, dummy card payment and total recalculation by
-  quantity (PLAN.md section 3). The site has no real coupon field (PLAN.md section 11); that
-  scope is covered here via the total recalculation instead.","12315","Recalculate totals when the quantity changes","","Wed Dec 09 18:47:09 UTC 2026","passed","Wed Dec 09 18:47:22 UTC 2026","","Checkout","Recalculate totals when the quantity changes",""
-"  Login/logout with an already registered account (PLAN.md section 3). The ""seed"" user is
-  created via UI at the start of each scenario that needs it and removed in a best-effort
-  cleanup hook (PLAN.md section 7).","3440","Login with invalid credentials shows an error","","Wed Dec 09 18:47:26 UTC 2026","passed","Wed Dec 09 18:47:30 UTC 2026","","Login and logout","Login with invalid credentials shows an error",""
-"  Adding, updating quantity and removing products from the cart (PLAN.md section 3).","9098","Update quantity from the product detail page","","Wed Dec 09 18:46:53 UTC 2026","passed","Wed Dec 09 18:47:02 UTC 2026","","Shopping cart","Update quantity from the product detail page",""
-"  New user sign-up via UI (PLAN.md section 3). Each scenario is independent and self-cleaning
-  (PLAN.md section 7): they don't depend on each other and don't leave orphaned test accounts,
-  so they can run safely in parallel.","8572","Register a new user with valid data and then delete the account","","Wed Dec 09 18:48:04 UTC 2026","passed","Wed Dec 09 18:48:12 UTC 2026","","User registration","Register a new user with valid data and then delete the account",""
+  HTTP 200; the real contract code travels in the ""responseCode"" field of the body.","196","Searching without the required parameter fails","","Thu Dec 10 20:43:34 UTC 2026","passed","Thu Dec 10 20:43:34 UTC 2026","","Search Product API","Searching without the required parameter fails",""
